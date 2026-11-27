@@ -1,6 +1,6 @@
 # Prime Video Content Dashboard
 
-![Dashboard preview](images/dashboard.png)
+![Dashboard preview](<dashboard.png.png>)
 
 ## Overview
 A dashboard profiling a streaming catalogue by type, genre, rating, country and release year.
@@ -8,7 +8,7 @@ A dashboard profiling a streaming catalogue by type, genre, rating, country and 
 **Tools:** [Confirm tool, e.g. Power BI]
 
 ## Dataset
-9,655 titles, 25 rating categories, 519 genre combinations and 5,771 directors. [Add source]
+9,655 titles, 25 rating categories, 519 genre combinations and 5,771 directors. 
 
 ## What I did
 - [Add steps from your report]
