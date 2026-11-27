@@ -1,6 +1,6 @@
 # Prime Video Content Dashboard
 
-![Dashboard preview](<dashboard.png.png>)
+![Dashboard preview](<dashboard.png (4).png>)
 
 ## Overview
 A dashboard profiling a streaming catalogue by type, genre, rating, country and release year.
